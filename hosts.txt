@@ -5,7 +5,7 @@
 172.253.145.188 alt4-mtalk.google.com
 172.253.135.188 alt5-mtalk.google.com
 173.194.42.188  alt6-mtalk.google.com
-142.251.96.188  alt7-mtalk.google.com
+172.253.135.188 alt7-mtalk.google.com
 142.250.100.188 alt8-mtalk.google.com
-142.251.13.190  dl.google.com
-173.194.43.136  dl.l.google.com
+173.194.43.190  dl.google.com
+173.194.43.93   dl.l.google.com
