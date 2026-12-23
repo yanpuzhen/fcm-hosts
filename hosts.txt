@@ -7,5 +7,5 @@
 108.177.93.188  alt6-mtalk.google.com
 142.251.96.188  alt7-mtalk.google.com
 192.178.233.188 alt8-mtalk.google.com
-142.251.146.7   dl.google.com
-74.125.195.93   dl.l.google.com
+142.251.147.7   dl.google.com
+74.125.195.91   dl.l.google.com
